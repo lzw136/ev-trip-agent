@@ -1,0 +1,12 @@
+# Core dependencies
+openai>=1.0.0
+python-dotenv>=1.0.0
+requests>=2.31.0
+
+# Optional: for enhanced functionality
+pydantic>=2.0.0
+rich>=13.0.0  # for pretty CLI output
+
+# Development dependencies
+pytest>=7.0.0
+black>=23.0.0

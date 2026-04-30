@@ -1,0 +1,128 @@
+{
+  "beijing_qingdao": {
+    "description": "北京到青岛的自驾路线，沿途经过天津、济南等城市",
+    "routes": [
+      {
+        "route_id": "bj_qd_1",
+        "name": "京沪高速线（推荐）",
+        "distance": 800,
+        "duration": 480,
+        "tolls": 380,
+        "waypoints": ["北京", "天津", "济南", "潍坊", "青岛"],
+        "highlights": ["八达岭长城", "天津古文化街", "济南趵突泉", "青岛栈桥"],
+        "segments": [
+          {"from": "北京", "to": "天津", "distance": 130, "highway": "京沪高速", "estimated_time": 90},
+          {"from": "天津", "to": "济南", "distance": 310, "highway": "京沪高速", "estimated_time": 180},
+          {"from": "济南", "to": "潍坊", "distance": 210, "highway": "济青高速", "estimated_time": 120},
+          {"from": "潍坊", "to": "青岛", "distance": 150, "highway": "济青高速", "estimated_time": 90}
+        ],
+        "charging_stations": ["天津服务区", "济南服务区", "潍坊服务区"],
+        "attractions": [
+          {"name": "天津古文化街", "city": "天津", "ticket": 0, "parking": 5, "recommended_time": 120},
+          {"name": "济南趵突泉", "city": "济南", "ticket": 40, "parking": 10, "recommended_time": 90},
+          {"name": "青岛栈桥", "city": "青岛", "ticket": 0, "parking": 15, "recommended_time": 60}
+        ]
+      },
+      {
+        "route_id": "bj_qd_2",
+        "name": "沿海高速线（风景好）",
+        "distance": 850,
+        "duration": 510,
+        "tolls": 350,
+        "waypoints": ["北京", "唐山", "秦皇岛", "大连", "烟台", "青岛"],
+        "highlights": ["秦皇岛海滩", "大连星海广场", "烟台蓬莱阁"],
+        "segments": [
+          {"from": "北京", "to": "唐山", "distance": 150, "highway": "京哈高速", "estimated_time": 100},
+          {"from": "唐山", "to": "秦皇岛", "distance": 100, "highway": "京哈高速", "estimated_time": 60},
+          {"from": "秦皇岛", "to": "大连", "distance": 200, "highway": "轮渡", "estimated_time": 180},
+          {"from": "大连", "to": "烟台", "distance": 150, "highway": "轮渡", "estimated_time": 150},
+          {"from": "烟台", "to": "青岛", "distance": 250, "highway": "烟海高速", "estimated_time": 150}
+        ],
+        "charging_stations": ["唐山服务区", "秦皇岛服务区", "大连市区", "烟台市区"],
+        "requires_ferry": true,
+        "attractions": [
+          {"name": "秦皇岛老虎石", "city": "秦皇岛", "ticket": 0, "parking": 10, "recommended_time": 120},
+          {"name": "大连星海广场", "city": "大连", "ticket": 0, "parking": 10, "recommended_time": 90}
+        ]
+      }
+    ]
+  },
+  "shanghai_xiamen": {
+    "description": "上海到厦门的沿海自驾路线，途经杭州、宁波、福州等城市",
+    "routes": [
+      {
+        "route_id": "sh_xm_1",
+        "name": "沈海高速线（推荐）",
+        "distance": 1050,
+        "duration": 600,
+        "tolls": 520,
+        "waypoints": ["上海", "嘉兴", "杭州", "宁波", "台州", "温州", "福州", "泉州", "厦门"],
+        "highlights": ["西湖", "普陀山", "武夷山"],
+        "segments": [
+          {"from": "上海", "to": "杭州", "distance": 180, "highway": "沪杭高速", "estimated_time": 120},
+          {"from": "杭州", "to": "宁波", "distance": 150, "highway": "杭甬高速", "estimated_time": 90},
+          {"from": "宁波", "to": "温州", "distance": 350, "highway": "沈海高速", "estimated_time": 210},
+          {"from": "温州", "to": "福州", "distance": 250, "highway": "沈海高速", "estimated_time": 150},
+          {"from": "福州", "to": "厦门", "distance": 270, "highway": "沈海高速", "estimated_time": 160}
+        ],
+        "charging_stations": ["杭州长安服务区", "宁波服务区", "温州服务区", "福州服务区", "厦门服务区"],
+        "attractions": [
+          {"name": "西湖", "city": "杭州", "ticket": 0, "parking": 20, "recommended_time": 180},
+          {"name": "普陀山", "city": "宁波", "ticket": 160, "parking": 30, "recommended_time": 240}
+        ]
+      }
+    ]
+  },
+  "beijing_chengdu": {
+    "description": "北京到成都的自驾路线，穿越华北和华中地区",
+    "routes": [
+      {
+        "route_id": "bj_cd_1",
+        "name": "京昆高速线（推荐）",
+        "distance": 1800,
+        "duration": 1080,
+        "tolls": 850,
+        "waypoints": ["北京", "石家庄", "太原", "西安", "汉中", "成都"],
+        "highlights": ["西安城墙", "秦始皇兵马俑", "成都火锅"],
+        "segments": [
+          {"from": "北京", "to": "石家庄", "distance": 320, "highway": "京港澳高速", "estimated_time": 180},
+          {"from": "石家庄", "to": "太原", "distance": 230, "highway": "石太高速", "estimated_time": 140},
+          {"from": "太原", "to": "西安", "distance": 600, "highway": "京昆高速", "estimated_time": 360},
+          {"from": "西安", "to": "汉中", "distance": 260, "highway": "京昆高速", "estimated_time": 150},
+          {"from": "汉中", "to": "成都", "distance": 390, "highway": "京昆高速", "estimated_time": 240}
+        ],
+        "charging_stations": ["石家庄服务区", "太原服务区", "西安服务区", "汉中服务区"],
+        "overnight_required": true,
+        "attractions": [
+          {"name": "秦始皇兵马俑", "city": "西安", "ticket": 120, "parking": 20, "recommended_time": 180},
+          {"name": "西安城墙", "city": "西安", "ticket": 54, "parking": 15, "recommended_time": 120}
+        ]
+      }
+    ]
+  },
+  "guangzhou_chengdu": {
+    "description": "广州到成都的南北方穿越路线",
+    "routes": [
+      {
+        "route_id": "gz_cd_1",
+        "name": "许广高速+二广高速线",
+        "distance": 1500,
+        "duration": 900,
+        "tolls": 720,
+        "waypoints": ["广州", "长沙", "武汉", "襄阳", "西安", "成都"],
+        "highlights": ["张家界", "武汉黄鹤楼"],
+        "segments": [
+          {"from": "广州", "to": "长沙", "distance": 400, "highway": "京港澳高速", "estimated_time": 240},
+          {"from": "长沙", "to": "武汉", "distance": 350, "highway": "京港澳高速", "estimated_time": 210},
+          {"from": "武汉", "to": "西安", "distance": 500, "highway": "福银高速", "estimated_time": 300},
+          {"from": "西安", "to": "成都", "distance": 710, "highway": "京昆高速", "estimated_time": 420}
+        ],
+        "charging_stations": ["长沙服务区", "武汉服务区", "西安服务区"],
+        "overnight_required": true,
+        "attractions": [
+          {"name": "武汉黄鹤楼", "city": "武汉", "ticket": 70, "parking": 15, "recommended_time": 120}
+        ]
+      }
+    ]
+  }
+}
